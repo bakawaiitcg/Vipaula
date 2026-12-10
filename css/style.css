@@ -135,14 +135,14 @@ em{font-style:italic}
 /* ==========================================================================
    Hero
    ========================================================================== */
-.hero{--veu:.55;position:relative;isolation:isolate;min-height:100vh;min-height:100svh;display:flex;align-items:center;padding:clamp(120px,16vh,170px) 0 clamp(80px,11vh,120px);overflow:hidden;background:var(--graf);color:var(--off)}
+.hero{--veu:.55;position:relative;isolation:isolate;min-height:100vh;min-height:100svh;display:flex;align-items:center;padding:clamp(120px,16vh,170px) 0 clamp(80px,11vh,120px);overflow:hidden;background:var(--lima);color:var(--verde)}
 /* foto de fundo: ocupa a direita e se funde ao cinza da esquerda; o véu cinza escurece a foto toda */
 .hero-bg{position:absolute;inset:0;z-index:-1;overflow:hidden}
 .hero-photo{position:absolute;top:0;right:0;width:min(68vw,1200px);height:100%;overflow:hidden}
 .hero-photo img{position:absolute;left:0;top:-6%;width:100%;height:112%;object-fit:cover;object-position:50% 30%;filter:saturate(.88)}
 .hero-photo::before{content:"";position:absolute;inset:0;z-index:1;background:
-  linear-gradient(0deg,rgb(55 52 56 / .7) 0%,rgb(55 52 56 / 0) 38%),
-  linear-gradient(90deg,var(--graf) 0%,rgb(55 52 56 / .82) 18%,rgb(55 52 56 / var(--veu)) 58%,rgb(55 52 56 / calc(var(--veu) + .06)) 100%)}
+  linear-gradient(0deg,rgb(151 255 129 / .7) 0%,rgb(151 255 129 / 0) 38%),
+  linear-gradient(90deg,var(--lima) 0%,rgb(151 255 129 / .82) 18%,rgb(151 255 129 / var(--veu)) 58%,rgb(151 255 129 / calc(var(--veu) + .06)) 100%)}
 .hero .wrap{position:relative}
 .hero-tx{max-width:min(800px,64%)}
 .hero h1{color:#fff;font-size:clamp(46px,7.3vw,120px);line-height:.95;letter-spacing:-.028em;text-wrap:balance}
