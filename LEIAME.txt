@@ -1,0 +1,26 @@
+VIPAULA ESTETICA - SITE NOVO
+============================
+
+Como ver: abra o index.html no navegador (ou publique a pasta inteira como antes).
+Nao precisa instalar nada. As fontes e as bibliotecas de movimento estao na propria pasta.
+
+Estrutura
+  index.html        todo o conteudo (textos, precos, links do WhatsApp)
+  css/style.css     visual (cores no topo do arquivo, em :root)
+  js/main.js        comportamento e animacoes
+  js/vendor/        GSAP, ScrollTrigger e Lenis (movimento e rolagem suave)
+  fonts/            Cormorant Garamond e Montserrat
+  img/              logos (escuro, claro) e lotus
+  fotos/ video/     midia original da Vipaula, sem alteracoes
+                    (fotos/ana-paula-hero.jpg e a foto de fundo da primeira tela;
+                    fotos/ana-paula-recorte.webp e a mesma foto sem o fundo, que fica por cima do verde)
+
+Para editar
+  - Precos e textos dos pacotes: procure o nome do pacote em index.html.
+    Cada preco aparece em tres lugares: cartao do catalogo, tabela geral e lista do formulario.
+  - Primeira tela: a foto fica escurecida com o cinza da marca. Para mais ou menos escuro,
+    mude --veu no inicio da regra .hero em css/style.css (0.55 agora; 0.7 = mais escuro, 0.4 = mais claro).
+    Para trocar a foto, substitua fotos/ana-paula-hero.jpg e fotos/ana-paula-recorte.webp
+    mantendo os mesmos nomes; as duas precisam ter o mesmo enquadramento (proporcao 9:16) para se encaixarem.
+  - Abertura com o logo: aparece uma vez por visita. Para revê-la, feche e abra a aba.
+  - Quem prefere menos movimento (configuracao do sistema "reduzir movimento") ve o site sem animacoes.
